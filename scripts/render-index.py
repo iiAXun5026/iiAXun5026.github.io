@@ -13,6 +13,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tarfile
 
@@ -159,13 +160,29 @@ def icon_from_deb(deb_path):
         return None
 
 
-def _icon_from_zst(data_blob):
+def _zstd_decompress(data_blob):
     try:
         import zstandard  # type: ignore
+
+        return zstandard.ZstdDecompressor().decompressobj().decompress(data_blob)
     except Exception:
+        pass
+    try:
+        proc = subprocess.run(
+            ["zstd", "-d", "-c"], input=data_blob, capture_output=True
+        )
+        if proc.returncode == 0 and proc.stdout:
+            return proc.stdout
+    except Exception:
+        pass
+    return None
+
+
+def _icon_from_zst(data_blob):
+    raw = _zstd_decompress(data_blob)
+    if not raw:
         return None
     try:
-        raw = zstandard.ZstdDecompressor().decompressobj().decompress(data_blob)
         with tarfile.open(fileobj=io.BytesIO(raw), mode="r:") as tf:
             return _pick_icon(tf)
     except Exception:
@@ -312,25 +329,26 @@ def build_list(stanzas, repo_root, assets_dir, meta_map=None):
         description = meta.get("description") or clean_description(stanza)
 
         image_src = None
-        depiction_icon = os.path.join(repo_root, "depictions", pkg, "icon.png")
-        if os.path.isfile(depiction_icon):
-            if icons_dir:
-                os.makedirs(icons_dir, exist_ok=True)
-                target = os.path.join(icons_dir, pkg + ".png")
-                with open(depiction_icon, "rb") as src, open(target, "wb") as dst:
-                    dst.write(src.read())
-                image_src = "icons/%s.png" % pkg
-        else:
-            filename = (stanza.get("Filename") or "").strip()
-            if filename:
-                deb_path = os.path.join(repo_root, filename.lstrip("./"))
-                blob = icon_from_deb(deb_path)
-                if blob and icons_dir:
+        if meta.get("icon", True) is not False:
+            depiction_icon = os.path.join(repo_root, "depictions", pkg, "icon.png")
+            if os.path.isfile(depiction_icon):
+                if icons_dir:
                     os.makedirs(icons_dir, exist_ok=True)
                     target = os.path.join(icons_dir, pkg + ".png")
-                    with open(target, "wb") as fh:
-                        fh.write(blob)
+                    with open(depiction_icon, "rb") as src, open(target, "wb") as dst:
+                        dst.write(src.read())
                     image_src = "icons/%s.png" % pkg
+            else:
+                filename = (stanza.get("Filename") or "").strip()
+                if filename:
+                    deb_path = os.path.join(repo_root, filename.lstrip("./"))
+                    blob = icon_from_deb(deb_path)
+                    if blob and icons_dir:
+                        os.makedirs(icons_dir, exist_ok=True)
+                        target = os.path.join(icons_dir, pkg + ".png")
+                        with open(target, "wb") as fh:
+                            fh.write(blob)
+                        image_src = "icons/%s.png" % pkg
 
         items.append(
             render_item(

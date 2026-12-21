@@ -1,5 +1,5 @@
 {
-  "_comment": "可选：按 Package id 覆盖插件卡片外观。未列出的插件会自动按 Section 分配 emoji 与分类标签。支持字段：name / emoji / tag / description。",
+  "_comment": "可选：按 Package id 覆盖插件卡片外观。未列出的插件会自动按 Section 分配 emoji 与分类标签；若包内自带图标则优先使用包内图标（可用 \"icon\": false 关闭）。支持字段：name / emoji / tag / description / icon。",
   "com.iiAXun.cameralevel": {
     "name": "CameraLevel",
     "emoji": "📷",
@@ -46,18 +46,21 @@
     "name": "Guava",
     "emoji": "🤚",
     "tag": "手势交互",
+    "icon": false,
     "description": "屏幕右滑返回手势，附带设置面板。"
   },
   "com.iiaxun.papaya": {
     "name": "学习通AI自动做题",
     "emoji": "📚",
     "tag": "学习工具",
+    "icon": false,
     "description": "配置 OpenAI 兼容接口后，悬浮窗一键识别单选、多选、判断、填空题并自动保存。"
   },
   "com.iiaxun.smgestures": {
     "name": "Safe Mode Gestures",
     "emoji": "🛡️",
     "tag": "系统工具",
+    "icon": false,
     "description": "长按电源键 5 秒进入安全模式。"
   }
 }
