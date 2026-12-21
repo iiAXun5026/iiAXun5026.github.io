@@ -20,7 +20,7 @@ for dirpath, _, files in os.walk(ROOT):
                 kv[k.strip()] = v.strip()
         pkg = kv.get('Package', '')
         arch = kv.get('Architecture', '')
-        if not pkg.startswith(PREFIX):
+        if not pkg.lower().startswith(PREFIX.lower()):
             print('WARN: %s in %s does not start with %s' % (pkg, path, PREFIX))
         body = r.stdout.strip()
         body += '\nFilename: ./' + path.replace(os.sep, '/')

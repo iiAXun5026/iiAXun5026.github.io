@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>XuN5026</title>
+<style>
+:root{color-scheme:dark light}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;font:16px/1.55 -apple-system,"SF Pro Text",system-ui,sans-serif;
+  background:#0b0d10;color:#e8eaed;display:flex;flex-direction:column;align-items:center;
+  padding:32px 22px 48px}
+.wrap{width:100%;max-width:480px}
+
+/* ===== 顶部名片卡 ===== */
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+  border-radius:22px;padding:28px 24px;backdrop-filter:blur(20px);
+  box-shadow:0 18px 50px -20px #000;text-align:center}
+.icon{width:96px;height:96px;border-radius:24px;margin:0 auto 18px;display:block;
+  box-shadow:0 8px 24px -8px rgba(120,170,255,.7)}
+h1{font-size:22px;margin:0 0 6px;letter-spacing:-.02em}
+.sub{margin:0 0 22px;color:#9aa2ad;font-size:14px}
+.url{font:12px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;color:#7fb4ff;
+  background:rgba(127,180,255,.08);border:1px dashed rgba(127,180,255,.3);border-radius:12px;
+  padding:10px 12px;margin:0 0 20px;display:block;text-decoration:none}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+a.btn{flex:1;min-width:0;text-align:center;display:inline-block;padding:12px 22px;border-radius:14px;
+  font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(#2f7bff,#1d5ce0);
+  box-shadow:0 8px 20px -10px #1d5ce0}
+a.btn.ghost{background:linear-gradient(#2f7bff,#1d5ce0);box-shadow:0 8px 20px -10px #1d5ce0;color:#fff}
+
+/* ===== 作品列表 ===== */
+.section-title{font-size:15px;font-weight:700;margin:30px 4px 14px;letter-spacing:.01em}
+.list{display:flex;flex-direction:column;gap:12px}
+.item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:18px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+.item .ic{width:48px;height:48px;border-radius:13px;flex:none;display:flex;align-items:center;
+  justify-content:center;font-size:24px;background:rgba(127,180,255,.12)}
+.item h3{font-size:15px;margin:0 0 4px}
+.item .ver{font:11px/1 ui-monospace,Menlo,monospace;color:#7fb4ff;margin-left:6px}
+.item p{margin:0;font-size:13px;color:#9aa2ad}
+.tag{display:inline-block;font-size:11px;color:#9aa2ad;background:rgba(255,255,255,.08);
+  border-radius:8px;padding:3px 8px;margin-top:8px}
+footer{margin-top:30px;font-size:12px;color:#666d78;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 名片 -->
+  <div class="card">
+    <img class="icon" src="https://raw.githubusercontent.com/iiAXun5026/iiAXun5026.github.io/main/icon.png" alt="Repo icon">
+    <h1>XuN5026</h1>
+    <p class="sub">APT 软件源 · 适用于 Sileo / Zebra / Cydia</p>
+    <a class="url" href="sileo://source/https://iiaxun5026.github.io/">https://iiaxun5026.github.io/</a>
+    <div class="row">
+      <a class="btn" href="sileo://source/https://iiaxun5026.github.io/">添加到 Sileo</a>
+      <a class="btn ghost" href="mqq://im/chat?chat_type=wpa&uin=45977128&version=1">添加 QQ</a>
+    </div>
+  </div>
+
+  <!-- 已发布作品 -->
+  <div class="section-title">已发布插件</div>
+  <div class="list">
+<!-- PLUGINS_START -->
+<!-- PLUGINS_END -->
+  </div>
+
+  <footer>签入此源表示你信任其作者 · 二进制包仅供自用</footer>
+</div>
+</body>
+</html>

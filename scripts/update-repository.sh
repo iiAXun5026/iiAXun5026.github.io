@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
-# Indexes debs/ into Packages, Packages.xz and Release and writes the site
-# GitHub Pages serves to _site/. Run by the workflow on every push to
-# main; on Debian or Ubuntu it runs the same by hand.
+# Indexes debs/ into Packages, Packages.gz, Packages.bz2, Packages.xz and
+# Release, then renders index.html from template.html + the new Packages
+# index, and writes the site GitHub Pages serves to _site/. Run by the
+# workflow on every push to main; on Debian or Ubuntu it runs the same
+# by hand.
 set -euo pipefail
 
 repository_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "${repository_root:?}"
 
-for command_name in apt-ftparchive xz; do
+for command_name in apt-ftparchive gzip bzip2 xz; do
   if ! command -v "$command_name" >/dev/null 2>&1; then
     echo "Missing required command: $command_name" >&2
     exit 69
@@ -51,8 +53,10 @@ awk '
 gzip -9 -c "$work_dir/Packages" > "$work_dir/Packages.gz"
 bzip2 -9 -c "$work_dir/Packages" > "$work_dir/Packages.bz2"
 xz -9e -c "$work_dir/Packages" > "$work_dir/Packages.xz"
+
 mkdir -p "$work_dir/indexes"
-cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" "$work_dir/Packages.xz" "$work_dir/indexes/"
+cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" \
+   "$work_dir/Packages.xz" "$work_dir/indexes/"
 
 # Release is written beside the indexes, never among them, so it does
 # not hash itself.
@@ -71,11 +75,14 @@ if ((${#packages[@]} > 0)); then
   mkdir -p "$site_dir/debs"
   cp "${packages[@]}" "$site_dir/debs/"
 fi
-for file in index.html icon.png CydiaIcon.png RepoIcon.png RepoIcon@2x.png RepoIcon@3x.png RepoIcon.webp sileo-featured.json; do
+
+for file in icon.png CydiaIcon.png RepoIcon.png RepoIcon@2x.png RepoIcon@3x.png \
+            RepoIcon.webp sileo-featured.json; do
   if [[ -f "$file" ]]; then
     cp "$file" "$site_dir/"
   fi
 done
+
 # The home page's QR code: Irisin's add-source link for the address
 # Pages serves, which the Camera opens in Irisin. Left out without
 # qrencode or an address, and the page shows the card without it.
@@ -85,10 +92,28 @@ if [[ -n "$source_url" ]] && command -v qrencode >/dev/null 2>&1; then
   qrencode -t SVG --svg-path -m 0 --foreground=1F232B -o "$site_dir/qr.svg" \
     "irisin://repository/add?url=$source_url"
 fi
+
 if [[ -d depictions ]]; then
   cp -R depictions "$site_dir/depictions"
 fi
-cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" "$work_dir/Packages.xz" "$work_dir/Release" "$site_dir/"
+
+# Packages 先建好，再由模板渲染出最终的 index.html（插件列表自动生成）。
+if [[ -f template.html && -f scripts/render-index.py ]]; then
+  python3 scripts/render-index.py \
+    --packages "$work_dir/Packages" \
+    --template template.html \
+    --output "$site_dir/index.html" \
+    --assets-dir "$site_dir" \
+    --repo-root "$repository_root" \
+    --meta plugins-meta.json
+elif [[ -f index.html ]]; then
+  echo "template.html missing, falling back to static index.html" >&2
+  cp index.html "$site_dir/"
+fi
+
+cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" \
+   "$work_dir/Packages.xz" "$work_dir/Release" "$site_dir/"
+
 # Pages runs no Jekyll over the site.
 touch "$site_dir/.nojekyll"
 
