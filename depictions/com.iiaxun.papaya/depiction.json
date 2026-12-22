@@ -1,0 +1,33 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tabs": [
+    {
+      "tabname": "详情",
+      "class": "DepictionStackView",
+      "views": [
+        { "class": "DepictionHeaderView", "title": "简介" },
+        { "class": "DepictionMarkdownView", "markdown": "为你学习时提供 AI解析：支持OpenAi兼容接口。", "useSpacing": true },
+        { "class": "DepictionMarkdownView", "markdown": "应用内悬浮窗自动识别作业、考试。", "useSpacing": true },
+        { "class": "DepictionMarkdownView", "markdown": "新版本提供防截图与防录屏功能。", "useSpacing": true },
+        { "class": "DepictionMarkdownView", "markdown": "请勿用于违法犯罪行为，使用后果与插件开发者无关！", "useSpacing": true },
+        { "class": "DepictionSeparatorView" },
+        { "class": "DepictionHeaderView", "title": "信息" },
+        { "class": "DepictionTableTextView", "title": "版本", "text": "1.0.16" },
+        { "class": "DepictionTableTextView", "title": "兼容", "text": "iOS 16.0 或更高" },
+        { "class": "DepictionTableTextView", "title": "包标识", "text": "com.iiaxun.papaya" },
+        { "class": "DepictionTableTextView", "title": "作者", "text": "iiAXun" }
+      ]
+    },
+    {
+      "tabname": "更新日志",
+      "class": "DepictionStackView",
+      "views": [
+        { "class": "DepictionSubheaderView", "title": "1.0.16" },
+        { "class": "DepictionMarkdownView", "markdown": "- 详情页改用原生 depiction 排版。\n- 录屏时截图改为临时保护画布，不再关闭悬浮菜单。", "useSpacing": true },
+        { "class": "DepictionSubheaderView", "title": "1.0.15" },
+        { "class": "DepictionMarkdownView", "markdown": "- 修复截图时 SpringBoard 崩溃注销。", "useSpacing": true }
+      ]
+    }
+  ]
+}
