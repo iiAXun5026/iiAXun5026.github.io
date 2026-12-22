@@ -1,66 +1,46 @@
 {
-  "_comment": "可选：按 Package id 覆盖插件卡片外观。未列出的插件会自动按 Section 分配 emoji 与分类标签；若包内自带图标则优先使用包内图标（可用 \"icon\": false 关闭）。支持字段：name / emoji / tag / description / icon。",
+  "_comment": "可选：仅覆盖插件卡片的外观（emoji / tag / icon）。名称与简介以 deb 里的 control 字段（Name / Description）为准，改了包就会同步；仅当 deb 缺少这些字段时才用这里的 name / description 兜底。\"icon\": false 表示强制用 emoji 而不用包内自带的图标。",
   "com.iiAXun.cameralevel": {
-    "name": "CameraLevel",
     "emoji": "📷",
-    "tag": "相机增强",
-    "description": "为 iOS 16 原生相机取景框增加断线水平仪，RootLess / RootHide 兼容 arm64、arm64e。"
+    "tag": "相机增强"
   },
   "com.iiaxun.cameralevel": {
-    "name": "CameraLevel",
     "emoji": "📷",
-    "tag": "相机增强",
-    "description": "为 iOS 16 原生相机取景框增加断线水平仪，RootLess / RootHide 兼容 arm64、arm64e。"
+    "tag": "相机增强"
   },
   "com.iiAXun.CC26": {
-    "name": "CC26 FIX A9-A11",
     "emoji": "🎛️",
-    "tag": "控制中心",
-    "description": "基于 Lionel CC26 修改，新增 A9–A11 多巴胺 / RootHide 设备支持，并加入电源菜单注销功能。"
+    "tag": "控制中心"
   },
   "com.iiaxun.cc26": {
-    "name": "CC26 FIX A9-A11",
     "emoji": "🎛️",
-    "tag": "控制中心",
-    "description": "基于 Lionel CC26 修改，新增 A9–A11 多巴胺 / RootHide 设备支持，并加入电源菜单注销功能。"
+    "tag": "控制中心"
   },
   "com.iiAXun.45977128": {
-    "name": "Hello Repo",
     "emoji": "🧪",
-    "tag": "测试包",
-    "description": "源初始化测试占位包，用于验证打包与发布流程。"
+    "tag": "测试包"
   },
   "com.iiaxun.45977128": {
-    "name": "Hello Repo",
     "emoji": "🧪",
-    "tag": "测试包",
-    "description": "源初始化测试占位包，用于验证打包与发布流程。"
+    "tag": "测试包"
   },
   "com.iiaxun.dualcapture": {
-    "name": "DualCapture",
     "emoji": "🎥",
-    "tag": "相机增强",
-    "description": "iOS 16 相机前后画中画同时录制视频。"
+    "tag": "相机增强"
   },
   "com.iiaxun.guava": {
-    "name": "Guava",
     "emoji": "🤚",
     "tag": "手势交互",
-    "icon": false,
-    "description": "屏幕右滑返回手势，附带设置面板。"
+    "icon": false
   },
   "com.iiaxun.papaya": {
-    "name": "学习通AI自动做题",
     "emoji": "📚",
     "tag": "学习工具",
-    "icon": false,
-    "description": "配置 OpenAI 兼容接口后，悬浮窗一键识别单选、多选、判断、填空题并自动保存。"
+    "icon": false
   },
   "com.iiaxun.smgestures": {
-    "name": "Safe Mode Gestures",
     "emoji": "🛡️",
     "tag": "系统工具",
-    "icon": false,
-    "description": "长按电源键 5 秒进入安全模式。"
+    "icon": false
   }
 }

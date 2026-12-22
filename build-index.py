@@ -26,8 +26,8 @@ for dirpath, _, files in os.walk(ROOT):
         body += '\nFilename: ./' + path.replace(os.sep, '/')
         body += '\nSize: %d' % os.path.getsize(path)
         body += '\nMD5sum: ' + hashlib.md5(open(path, 'rb').read()).hexdigest()
-        best[(pkg, arch)] = body
+        best[(pkg, arch, kv.get('Version', ''))] = body
 
 with open('Packages', 'w') as fh:
     fh.write('\n'.join(best[k] for k in sorted(best)) + ('\n' if best else ''))
-print('packages:', ', '.join(f'{k[0]}({k[1]})' for k in sorted(best)) if best else '(none)')
+print('packages:', ', '.join(f'{k[0]}({k[1]})={k[2]}' for k in sorted(best)) if best else '(none)')

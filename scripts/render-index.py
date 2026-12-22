@@ -319,14 +319,15 @@ def build_list(stanzas, repo_root, assets_dir, meta_map=None):
         if not isinstance(meta, dict):
             meta = {}
 
-        name = (meta.get("name") or stanza.get("Name") or pkg).strip()
+        # 名称/简介以 deb control 为准，meta 只在 deb 缺失时兜底
+        name = (stanza.get("Name") or meta.get("name") or pkg).strip()
         version = (stanza.get("Version") or "").strip() or "0"
 
         emoji, tag = section_style(stanza)
         emoji = (meta.get("emoji") or emoji).strip()
         tag = (meta.get("tag") or tag).strip()
 
-        description = meta.get("description") or clean_description(stanza)
+        description = clean_description(stanza) or (meta.get("description") or "")
 
         image_src = None
         if meta.get("icon", True) is not False:

@@ -23,6 +23,20 @@ Filename: ./debs/com.iiAXun.CC26_1.0.0_iphoneos-arm64e.deb
 Size: 18484
 MD5sum: 010549edc6a9ef8c159c702af37c10a9
 Package: com.iiAXun.cameralevel
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Description: 为iOS 16系统增加相机取景框断线水平仪
+Name: CameraLevel RootLess
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
+Installed-Size: 410
+Filename: ./debs/com.iiAXun.cameralevel_1.0.1_iphoneos-arm64.deb
+Size: 20476
+MD5sum: 443359b4f9da46318aeaa31157ba7d8d
+Package: com.iiAXun.cameralevel
 Version: 1.0.2
 Architecture: iphoneos-arm64
 Description: 为iOS 16系统增加相机取景框断线水平仪。
@@ -36,6 +50,20 @@ Installed-Size: 410
 Filename: ./debs/com.iiAXun.cameralevel_1.0.2_iphoneos-arm64.deb
 Size: 20452
 MD5sum: 14d768a265e670365493f08e063f3285
+Package: com.iiAXun.cameralevel
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Description: 为iOS 16系统增加相机取景框断线水平仪
+Name: CameraLevel RootHide
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Installed-Size: 184
+Filename: ./debs/com.iiAXun.cameralevel_1.0.1_iphoneos-arm64e.deb
+Size: 15156
+MD5sum: d78426837a3565d55b2d777592178b5f
 Package: com.iiAXun.cameralevel
 Version: 1.0.2
 Architecture: iphoneos-arm64e
@@ -92,6 +120,52 @@ Filename: ./debs/com.iiaxun.papaya_1.0.3_iphoneos-arm64.deb
 Size: 97878
 MD5sum: 1a3cdf60046cdbbaa91e759030143acf
 Package: com.iiaxun.papaya
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
+Name: 学习通AI自动做题
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 255
+Filename: ./debs/com.iiaxun.papaya_1.0.1_iphoneos-arm64e.deb
+Size: 60568
+MD5sum: 0804097511ad2418e932cc989a946ab1
+Package: com.iiaxun.papaya
+Version: 1.0.16
+Architecture: iphoneos-arm64e
+Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本提供防截图与防录屏两个独立开关，并在设置页截图时隐藏API地址。
+Name: 学习AI解析答案
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 328
+Filename: ./debs/com.iiaxun.papaya_1.0.16_iphoneos-arm64e.deb
+Size: 86652
+MD5sum: 3894d4ff1da92a84cb112ca3d19f0125
+Package: com.iiaxun.papaya
+Version: 1.0.17
+Architecture: iphoneos-arm64e
+Description: 为你学习时提供 AI解析：支持OpenAi兼容接口。
+ 应用内悬浮窗自动识别作业、考试。
+ 新版本提供防截图与防录屏功能。
+ 请勿用于违法犯罪行为，使用后果与插件开发者无关！
+Name: 学习AI解析答案
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+SileoDepiction: https://iiAXun5026.github.io/depictions/com.iiaxun.papaya/depiction.json
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 328
+Filename: ./debs/com.iiaxun.papaya_1.0.17_iphoneos-arm64e.deb
+Size: 86708
+MD5sum: 821043412f7b9ae07c94ef2cd195d27b
+Package: com.iiaxun.papaya
 Version: 1.0.3
 Architecture: iphoneos-arm64e
 Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
@@ -105,6 +179,34 @@ Installed-Size: 308
 Filename: ./debs/com.iiaxun.papaya_1.0.3_iphoneos-arm64e.deb
 Size: 75280
 MD5sum: 907df4c67086610beb6fee32e35b29f6
+Package: com.iiaxun.papaya
+Version: 1.0.4
+Architecture: iphoneos-arm64e
+Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本已更新实时防录屏检测。
+Name: 学习AI解析答案
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 325
+Filename: ./debs/com.iiaxun.papaya_1.0.4_iphoneos-arm64e.deb
+Size: 80744
+MD5sum: dbf2294328d4a7b6e24501f9f8ea9778
+Package: com.iiaxun.papaya
+Version: 1.0.7
+Architecture: iphoneos-arm64e
+Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本提供防截图与防录屏两个独立开关，并在设置页截图时隐藏API地址。
+Name: 学习AI解析答案
+Icon: https://owngoal-dev.github.io/Apelin/icons/wiki.qaq.apelin.dev.tweak.png
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 326
+Filename: ./debs/com.iiaxun.papaya_1.0.7_iphoneos-arm64e.deb
+Size: 81812
+MD5sum: 91e6f7fe702b3e78e17bdbf4503c3f62
 Package: com.iiaxun.smgestures
 Version: 1.0.0
 Architecture: iphoneos-arm64
