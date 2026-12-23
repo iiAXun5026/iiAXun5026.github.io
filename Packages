@@ -10,7 +10,7 @@ Depends: mobilesubstrate
 Filename: ./debs/com.iiAXun.45977128_0.0.1_iphoneos-arm64.deb
 Size: 732
 MD5sum: de63b716544d4f587d00ee37fdb52911
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.45977128.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.45977128.png
 
 Package: com.iiAXun.CC26
 Name: CC26 FIX A9-A11
@@ -24,14 +24,14 @@ Architecture: iphoneos-arm64e
 Filename: ./debs/com.iiAXun.CC26_1.0.0_iphoneos-arm64e.deb
 Size: 18484
 MD5sum: 010549edc6a9ef8c159c702af37c10a9
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.CC26.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.CC26.png
 
 Package: com.iiAXun.cameralevel
 Version: 1.0.1
 Architecture: iphoneos-arm64
 Description: 为iOS 16系统增加相机取景框断线水平仪
 Name: CameraLevel RootLess
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.cameralevel.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.cameralevel.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -46,7 +46,7 @@ Version: 1.0.2
 Architecture: iphoneos-arm64
 Description: 为iOS 16系统增加相机取景框断线水平仪。
 Name: CameraLevel RootLess
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.cameralevel.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.cameralevel.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -61,7 +61,7 @@ Version: 1.0.1
 Architecture: iphoneos-arm64e
 Description: 为iOS 16系统增加相机取景框断线水平仪
 Name: CameraLevel RootHide
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.cameralevel.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.cameralevel.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -76,7 +76,7 @@ Version: 1.0.2
 Architecture: iphoneos-arm64e
 Description: 为iOS 16系统增加相机取景框断线水平仪。
 Name: CameraLevel RootHide
-Icon: https://iiaxun5026.github.io/icons/com.iiAXun.cameralevel.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiAXun.cameralevel.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -91,7 +91,7 @@ Version: 0.1.12
 Architecture: iphoneos-arm64e
 Description: Front and rear picture-in-picture video recording in Camera for iOS 16.
 Name: DualCapture
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.dualcapture.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.dualcapture.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -114,14 +114,14 @@ Installed-Size: 203
 Filename: ./debs/com.iiaxun.guava_0.1.0_iphoneos-arm64e.deb
 Size: 38774
 MD5sum: 5ea6772ea7f0fc171df28294bfdfcbb3
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.guava.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.guava.png
 
 Package: com.iiaxun.papaya
 Version: 1.0.3
 Architecture: iphoneos-arm64
 Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
 Name: 学习通AI自动做题
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -136,7 +136,7 @@ Version: 1.0.1
 Architecture: iphoneos-arm64e
 Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
 Name: 学习通AI自动做题
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -151,7 +151,7 @@ Version: 1.0.16
 Architecture: iphoneos-arm64e
 Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本提供防截图与防录屏两个独立开关，并在设置页截图时隐藏API地址。
 Name: 学习AI解析答案
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -169,7 +169,7 @@ Description: 为你学习时提供 AI解析：支持OpenAi兼容接口。
  新版本提供防截图与防录屏功能。
  请勿用于违法犯罪行为，使用后果与插件开发者无关！
 Name: 学习AI解析答案
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 SileoDepiction: https://iiAXun5026.github.io/depictions/com.iiaxun.papaya/depiction.json
 Author: iiAXun
 Maintainer: iiAXun
@@ -188,7 +188,7 @@ Description: 为你学习时提供 AI解析：支持OpenAi兼容接口。
  新版本提供防截图与防录屏功能。
  请勿用于违法犯罪行为，使用后果与插件开发者无关！
 Name: 学习AI解析答案
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 SileoDepiction: https://iiAXun5026.github.io/depictions/com.iiaxun.papaya/depiction.json
 Author: iiAXun
 Maintainer: iiAXun
@@ -204,7 +204,7 @@ Version: 1.0.3
 Architecture: iphoneos-arm64e
 Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
 Name: 学习通AI自动做题
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -219,7 +219,7 @@ Version: 1.0.4
 Architecture: iphoneos-arm64e
 Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本已更新实时防录屏检测。
 Name: 学习AI解析答案
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -234,7 +234,7 @@ Version: 1.0.7
 Architecture: iphoneos-arm64e
 Description: 为你学习时提供AI解析：支持OpenAi兼容接口、应用内悬浮窗自动识别作业、考试。新版本提供防截图与防录屏两个独立开关，并在设置页截图时隐藏API地址。
 Name: 学习AI解析答案
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.papaya.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -249,7 +249,7 @@ Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: Hold the power button for 5 seconds to enter Safe Mode.
 Name: Safe Mode Gestures
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.smgestures.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.smgestures.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks
@@ -264,7 +264,7 @@ Version: 1.0.0
 Architecture: iphoneos-arm64e
 Description: Hold the power button for 5 seconds to enter Safe Mode.
 Name: Safe Mode Gestures
-Icon: https://iiaxun5026.github.io/icons/com.iiaxun.smgestures.png
+Icon: https://iiaxun5026.github.io/icons/glass/com.iiaxun.smgestures.png
 Author: iiAXun
 Maintainer: iiAXun
 Section: Tweaks

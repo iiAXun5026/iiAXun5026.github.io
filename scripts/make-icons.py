@@ -22,6 +22,7 @@ from repolib import latest_stanzas, parse_packages
 SIZE = 1024
 SS = 2  # 符号超采样倍数
 GLYPH_SCALE = 1.3  # 符号相对画布的放大倍率
+ICON_DIR = "icons/glass"  # 图标子目录（换目录名即可刷新客户端缓存）
 SW = 26  # 线条粗细（1024 画布）
 
 # --------------------------------------------------------------------------
@@ -397,7 +398,7 @@ def main(argv=None):
         return 0
 
     latest = latest_stanzas(stanzas)
-    icons_dir = os.path.join(args.out_dir, "icons")
+    icons_dir = os.path.join(args.out_dir, ICON_DIR)
     styles = {}
     for pkg, stanza in latest.items():
         style = pick_style(pkg, stanza.get("Name"), stanza.get("Description"))
@@ -410,11 +411,11 @@ def main(argv=None):
         for stanza in stanzas:
             pkg = (stanza.get("Package") or "").strip()
             if pkg in styles:
-                stanza["Icon"] = "%s/icons/%s.png" % (base, pkg)
+                stanza["Icon"] = "%s/%s/%s.png" % (base, ICON_DIR, pkg)
         write_packages(stanzas, args.packages)
 
     print("%d 个插件图标已生成%s" % (
-        len(styles), "：" + base + "/icons/" if base else ""))
+        len(styles), "：" + base + "/" + ICON_DIR + "/" if base else ""))
     return 0
 
 

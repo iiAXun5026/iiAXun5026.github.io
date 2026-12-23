@@ -21,6 +21,7 @@ from repolib import (
     section_style,
 )
 
+ICON_DIR = "icons/glass"
 MARK_START = "<!-- PLUGINS_START -->"
 MARK_END = "<!-- PLUGINS_END -->"
 
@@ -67,8 +68,8 @@ def build_items(latest, meta_map, assets_dir=""):
         tag = (meta.get("tag") or "").strip() or section_tag
 
         icon_src = None
-        if assets_dir and os.path.isfile(os.path.join(assets_dir, "icons", pkg + ".png")):
-            icon_src = "icons/%s.png" % pkg
+        if assets_dir and os.path.isfile(os.path.join(assets_dir, ICON_DIR, pkg + ".png")):
+            icon_src = "%s/%s.png" % (ICON_DIR, pkg)
 
         items.append(render_item(emoji, name, version, description, tag, icon_src))
     return items
