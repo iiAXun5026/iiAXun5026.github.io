@@ -50,14 +50,12 @@ awk '
   }
 ' "$work_dir/Packages"
 
-# 按插件名称/简介挑 emoji，渲染成 PNG 并把 Icon 字段写回 Packages，
-# 这样 Sileo 列表里显示的就是这张 emoji 图标。
-python3 scripts/inject-icons.py \
+# 为每个插件生成专属图标（柔和渐变底 + 白色玻璃质感符号），
+# 并把 Icon 字段写回 Packages，Sileo 列表里显示的就是这张图标。
+python3 scripts/make-icons.py \
   --packages "$work_dir/Packages" \
   --out-dir "$site_dir" \
-  --base-url "${SOURCE_URL:-}" \
-  --meta plugins-meta.json \
-  --cache emoji
+  --base-url "${SOURCE_URL:-}"
 
 gzip -9 -c "$work_dir/Packages" > "$work_dir/Packages.gz"
 bzip2 -9 -c "$work_dir/Packages" > "$work_dir/Packages.bz2"
@@ -112,6 +110,7 @@ if [[ -f template.html && -f scripts/render-index.py ]]; then
     --packages "$work_dir/Packages" \
     --template template.html \
     --output "$site_dir/index.html" \
+    --assets-dir "$site_dir" \
     --meta plugins-meta.json
 elif [[ -f index.html ]]; then
   echo "template.html missing, falling back to static index.html" >&2

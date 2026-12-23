@@ -52,7 +52,7 @@ def render_item(emoji, name, version, description, tag, icon_src=None):
     )
 
 
-def build_items(latest, meta_map):
+def build_items(latest, meta_map, assets_dir=""):
     items = []
     for pkg in sorted(latest, key=lambda k: (latest[k].get("Name") or k).casefold()):
         stanza = latest[pkg]
@@ -66,7 +66,11 @@ def build_items(latest, meta_map):
         emoji = (meta.get("emoji") or "").strip() or pick_emoji(stanza)
         tag = (meta.get("tag") or "").strip() or section_tag
 
-        items.append(render_item(emoji, name, version, description, tag))
+        icon_src = None
+        if assets_dir and os.path.isfile(os.path.join(assets_dir, "icons", pkg + ".png")):
+            icon_src = "icons/%s.png" % pkg
+
+        items.append(render_item(emoji, name, version, description, tag, icon_src))
     return items
 
 
@@ -75,6 +79,7 @@ def main(argv=None):
     parser.add_argument("--packages", default="Packages")
     parser.add_argument("--template", default="template.html")
     parser.add_argument("--output", default="index.html")
+    parser.add_argument("--assets-dir", default="")
     parser.add_argument("--meta", default="plugins-meta.json")
     args = parser.parse_args(argv)
 
@@ -86,7 +91,7 @@ def main(argv=None):
         return 2
 
     latest = latest_stanzas(parse_packages(args.packages))
-    items = build_items(latest, load_meta(args.meta))
+    items = build_items(latest, load_meta(args.meta), args.assets_dir or "")
 
     if items:
         block = "\n" + "\n\n".join(items) + "\n"

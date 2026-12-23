@@ -181,6 +181,25 @@ Size: 86708
 MD5sum: 821043412f7b9ae07c94ef2cd195d27b
 
 Package: com.iiaxun.papaya
+Version: 1.0.22
+Architecture: iphoneos-arm64e
+Description: 为你学习时提供 AI解析：支持OpenAi兼容接口。
+ 应用内悬浮窗自动识别作业、考试。
+ 新版本提供防截图与防录屏功能。
+ 请勿用于违法犯罪行为，使用后果与插件开发者无关！
+Name: 学习AI解析答案
+Icon: https://iiaxun5026.github.io/icons/com.iiaxun.papaya.png
+SileoDepiction: https://iiAXun5026.github.io/depictions/com.iiaxun.papaya/depiction.json
+Author: iiAXun
+Maintainer: iiAXun
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate, preferenceloader
+Installed-Size: 362
+Filename: ./debs/com.iiaxun.papaya_1.0.22_iphoneos-arm64e.deb
+Size: 98914
+MD5sum: 7fbb6d1d2234d006d1d41971b4774b68
+
+Package: com.iiaxun.papaya
 Version: 1.0.3
 Architecture: iphoneos-arm64e
 Description: 学习通 AI 自动做题插件：支持系统设置配置 OpenAI 兼容接口，应用内悬浮窗一键识别单选/多选/判断/填空题并自动保存。
