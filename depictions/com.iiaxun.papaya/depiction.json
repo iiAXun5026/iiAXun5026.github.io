@@ -13,7 +13,7 @@
         { "class": "DepictionMarkdownView", "markdown": "请勿用于违法犯罪行为，使用后果与插件开发者无关！", "useSpacing": true },
         { "class": "DepictionSeparatorView" },
         { "class": "DepictionHeaderView", "title": "信息" },
-        { "class": "DepictionTableTextView", "title": "版本", "text": "1.0.24" },
+        { "class": "DepictionTableTextView", "title": "版本", "text": "1.0.25" },
         { "class": "DepictionTableTextView", "title": "兼容", "text": "iOS 16.0 或更高" },
         { "class": "DepictionTableTextView", "title": "包标识", "text": "com.iiaxun.papaya" },
         { "class": "DepictionTableTextView", "title": "作者", "text": "iiAXun" }
@@ -23,6 +23,8 @@
       "tabname": "更新日志",
       "class": "DepictionStackView",
       "views": [
+        { "class": "DepictionSubheaderView", "title": "1.0.25" },
+        { "class": "DepictionMarkdownView", "markdown": "- 新增「我的」页面。", "useSpacing": true },
         { "class": "DepictionSubheaderView", "title": "1.0.24" },
         { "class": "DepictionMarkdownView", "markdown": "- 修复已知BUG", "useSpacing": true },
         { "class": "DepictionSubheaderView", "title": "1.0.17" },
