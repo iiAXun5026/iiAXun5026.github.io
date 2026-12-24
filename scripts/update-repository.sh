@@ -57,15 +57,6 @@ python3 scripts/make-icons.py \
   --out-dir "$site_dir" \
   --base-url "${SOURCE_URL:-}"
 
-# Filename 改写成下载计数地址（服务端计数后 302 到 GitHub Pages 上的真实文件）。
-# 未配置 STATS_BASE_URL 时保持原相对路径。
-STATS_BASE_URL="${STATS_BASE_URL:-https://119.188.240.206:18245}"
-if [[ -n "$STATS_BASE_URL" ]]; then
-  python3 scripts/rewrite-filename.py \
-    --packages "$work_dir/Packages" \
-    --base-url "$STATS_BASE_URL"
-fi
-
 gzip -9 -c "$work_dir/Packages" > "$work_dir/Packages.gz"
 bzip2 -9 -c "$work_dir/Packages" > "$work_dir/Packages.bz2"
 xz -9e -c "$work_dir/Packages" > "$work_dir/Packages.xz"
